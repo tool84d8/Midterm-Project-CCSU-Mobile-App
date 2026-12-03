@@ -1,4 +1,5 @@
-# CCSU-Mobile-App
+Midterm Project
+
 CCSU Mobile App GUI
 A Python-based graphical user interface (GUI) application designed to simulate a mobile campus information app for Central Connecticut State University (CCSU). This project was developed as a Midterm Project and provides students with quick access to university-related information through a simple, user-friendly interface.
 
